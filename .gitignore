@@ -1,0 +1,32 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# Generated stock market data
+data/raw/
+data/processed/
+*.csv
+
+# Model and temporary files
+*.pkl
+*.joblib
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace settings
+.vscode/
