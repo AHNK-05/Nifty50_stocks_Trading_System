@@ -38,7 +38,7 @@ Nifty50_stocks_Trading_System/
 ├──src/
 │   ├── 01_nifty50_data_fetcher.ipynb
 │   ├── 02_momentum_stock_screener.ipynb
-│   └── 03_breakout_pullback_signals.ipynb
+│   └── 03_Strategy_engines.ipynb
 │
 ├── requirements.txt
 ├── README.md
@@ -71,7 +71,7 @@ Open the notebooks using Jupyter Notebook or Google Colab and execute them in th
 
 1. NIFTY 50 Stock Data Collection
 2. Momentum-Based Stock Screener
-3. Breakout and Pullback Signal Generation
+3. Strategy_engine
 
 ## Trading Approach
 
