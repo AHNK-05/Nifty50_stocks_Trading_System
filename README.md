@@ -29,6 +29,7 @@ The project is developed using Python and the following libraries:
 - **NumPy** – Numerical computations.
 - **Pandas** – Data manipulation and analysis.
 - **yfinance** – Fetching historical stock market data from Yahoo Finance.
+- **requests** - Data collection
 
 ## Project Structure
 
